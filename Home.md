@@ -4,7 +4,7 @@
 
 + [Быстрый старт](https://github.com/4gname/UltraMine/wiki/Quickstart "Quickstart")
 + Конфигурация сервера
-  + Базовая настройка сервера - [server.yml](https://github.com/4gname/UltraMine/wiki/Server.yml server.yml)
+  + Базовая настройка сервера - [server.yml](https://github.com/4gname/UltraMine/wiki/Server.yml "server.yml")
   + Настройка миров - worlds.yml
   + Настройка пермишанов - Permissions
   + Блокировка предметов - itemblocker.yml
