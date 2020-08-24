@@ -9,6 +9,7 @@
   + Настройка пермишанов - [Permissions](https://github.com/4gname/UltraMine/wiki/Permissions "Permissions")
   + Блокировка предметов - [itemblocker.yml](https://github.com/4gname/UltraMine/wiki/Itemblocker.yml "itemblocker.yml")
 + [Спавн мобов в UltraMine](https://github.com/4gname/UltraMine/wiki/Спавн-мобов-в-UltraMine "Mobs")
++ [Настройка start-файла](https://github.com/4gname/UltraMine/wiki/Launching "Launching")
 
 Прочие ссылки:
 + [Исходники ядра](https://github.com/4gname/UltraMine/tree/master/ultramine/ultrasource "src")
