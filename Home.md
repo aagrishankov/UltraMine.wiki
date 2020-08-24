@@ -11,7 +11,7 @@
 + Спавн мобов в UltraMine
 
 Прочие ссылки:
-+ [Исходники ядра]( "src")
++ [Исходники ядра](https://github.com/4gname/UltraMine/tree/master/ultramine/ultrasource "src")
 + [Maven репозиторий](http://maven.ultramine.ru/org/ultramine/core/ "Maven")
 
 Известные несовместимости:
