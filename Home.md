@@ -12,6 +12,7 @@
 + [Настройка start-файла](https://github.com/4gname/UltraMine/wiki/Launching "Launching")
 
 Прочие ссылки:
++ [libraries](https://github.com/4gname/UltraMine/raw/master/ultramine/libraries/libraries.zip "libraries")
 + [Исходники ядра](https://github.com/4gname/UltraMine/tree/master/ultramine/ultrasource "src")
 + [Maven репозиторий](http://maven.ultramine.ru/org/ultramine/core/ "Maven")
 
