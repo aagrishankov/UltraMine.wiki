@@ -5,14 +5,14 @@
 + [Быстрый старт](https://github.com/4gname/UltraMine/wiki/Quickstart "Quickstart")
 + Конфигурация сервера
   + Базовая настройка сервера - [server.yml](https://github.com/4gname/UltraMine/wiki/Server.yml "server.yml")
-  + Настройка миров - worlds.yml
-  + Настройка пермишанов - Permissions
-  + Блокировка предметов - itemblocker.yml
+  + Настройка миров - [worlds.yml](https://github.com/4gname/UltraMine/wiki/Worlds.yml "worlds.yml")
+  + Настройка пермишанов - [Permissions](https://github.com/4gname/UltraMine/wiki/Permissions "Permissions")
+  + Блокировка предметов - [itemblocker.yml](https://github.com/4gname/UltraMine/wiki/Itemblocker.yml "itemblocker.yml")
 + Спавн мобов в UltraMine
 
 Прочие ссылки:
-+ Исходники ядра
-+ Maven репозиторий
++ [Исходники ядра]( "src")
++ [Maven репозиторий](maven.ultramine.ru/org/ultramine/core/ "Maven")
 
 Известные несовместимости:
 
