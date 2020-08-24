@@ -1,6 +1,6 @@
 `settings/server.yml` - Базовый конфиг ядра. Полностью заменяет ванильный `server.properties` и также содержит другие опции. Синтаксис конфигурации - [YAML](https://ru.wikipedia.org/wiki/YAML).
 
-```cfg
+```yml
 listen:
     minecraft:
         serverIP: '' #IP minecraft сервера. Оставить пустым для любого IP (vanilla)
