@@ -12,7 +12,7 @@
 
 Прочие ссылки:
 + [Исходники ядра]( "src")
-+ [Maven репозиторий](maven.ultramine.ru/org/ultramine/core/ "Maven")
++ [Maven репозиторий](http://maven.ultramine.ru/org/ultramine/core/ "Maven")
 
 Известные несовместимости:
 
