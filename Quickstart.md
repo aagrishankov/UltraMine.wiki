@@ -9,7 +9,7 @@
 wget -O bootstrap.jar http://get.ultramine.ru/bootstrap.jar && java -jar bootstrap.jar --install
 ```
 
-В Windows можно просто [скачать bootstrap](https://github.com/4gname/UltraMine/raw/master/ultramine/bootstrap/bootstrap.jar, "bootstrap.jar"), поместить файл bootstrap.jar в пустую директорию и запустить двойным кликом.
+В Windows можно просто [скачать bootstrap](https://github.com/4gname/UltraMine/raw/master/ultramine/bootstrap/bootstrap.jar "bootstrap.jar"), поместить файл bootstrap.jar в пустую директорию и запустить двойным кликом.
 
 В результате будет загружена последняя версия ядра, библиотеки (директория libraries) и созданы скрипты для запуска. Запускать сервер следует командой `./start.sh` в Linux и двойным кликом по `start.bat` в Windows.
 
